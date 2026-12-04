@@ -109,7 +109,7 @@
     <td align="center">🔮 Em criação</td>
   </tr>
   <tr>
-    <td><strong>MatchScraper</strong></td>
+    <td><a href="https://github.com/brunoborges2025/MatchScraper"><strong>MatchScraper</strong></a></td>
     <td>Sistema de Captação de Leads em Páginas Meta.</td>
     <td align="center">🛠️ Em Evolução</td>
   </tr>
