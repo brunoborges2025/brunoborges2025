@@ -105,18 +105,18 @@
   </tr>
   <tr>
     <td><strong>Seek A.I</strong></td>
-    <td>Sistema de captação imobiliária</td>
-    <td align="center">🛠️ Em evolução</td>
-  </tr>
-  <tr>
-    <td><strong>Automações</strong></td>
-    <td>Integrações entre WhatsApp, fluxos, inteligência artificial e APIs.</td>
-    <td align="center">⚗️ Em experimentação</td>
-  </tr>
-  <tr>
-    <td><strong>Laboratório de IA</strong></td>
-    <td>Assistentes, protótipos e novas experiências digitais.</td>
+    <td>Sistema de captação imobiliária (Projeto Privado)</td>
     <td align="center">🔮 Em criação</td>
+  </tr>
+  <tr>
+    <td><strong>MatchScraper</strong></td>
+    <td>Sistema de Captação de Leads em Páginas Meta.</td>
+    <td align="center">🛠️ Em Evolução</td>
+  </tr>
+  <tr>
+    <td><strong>CertiDoc A.I</strong></td>
+    <td>Emissor Automatizado de Certidões Imobiliárias (Projeto Privado).</td>
+    <td align="center">⚗️ MVP em funcionamento</td>
   </tr>
 </table>
 
